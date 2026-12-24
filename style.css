@@ -67,7 +67,7 @@ img,video,svg{display:block;max-width:100%}
 .saloon{background:var(--gold);color:var(--ink);padding-block:var(--gap)}.saloon h2{font-size:clamp(2.2rem,4.6vw,3.8rem)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
 .split p+p{margin-top:16px}.split .row{margin-top:28px}
-.did{font:600 clamp(1.5rem,2.6vw,2.1rem)/1.15 var(--head)}
+.did{font:600 clamp(1.35rem,2vw,1.7rem)/1.15 var(--head)}
 .did li{padding:14px 0;border-bottom:2px solid #1a133833}.did li:first-child{padding-top:0}
 
 /* donuts */
